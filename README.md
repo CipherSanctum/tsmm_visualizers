@@ -10,7 +10,7 @@ A source for the best TSMM Visualizers
     - Ideally, make sure whatever music is visible on the screen is not super inappropriate. I don't care if swears or insults are in the names of the songs you have, but if it has anything against little kids *(such as promoting bad things toward them)*, then you get rejected on the spot. Same with naked people, and violent images.
 2. Export your visualizer.
     - It will turn it into a zip file with a json file, and any included images you added,
-3. Put the screen shot you took, and the zip file you exported into the same folder.
+3. Put the screen shot you took, and the zip file you exported into the same folder. Name the folder like so: your_user_name_or_real_name - name_of_visualizer
 4. On this repository:
     - Add file >
     - Upload files >
