@@ -1,2 +1,2 @@
 # Dark visualizer requirements
-- The visualizer must be mostly dark than bright.
+- Visualizer must be darker than it is brighter.
