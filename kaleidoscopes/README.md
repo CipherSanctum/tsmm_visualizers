@@ -1,4 +1,2 @@
-# Kaleidoscopes go in this folder
-
-## Requirements
+# Kaleidoscopes requirements
 - Must use at least 1 Kaleidoscope layer
