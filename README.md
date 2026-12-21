@@ -15,7 +15,7 @@ A source for the best TSMM Visualizers
     - Add file >
     - Upload files >
     - Drag and drop the folder you just made. Then upload it.
-5. Do a pull request.
+5. Do a pull request, and give me a suggestion on what sub folder / category you think it should be in *(or suggest adding one if it doesn't exist)*.
 6. I will check it out, and approve or deny with comments on what you ought to do to make it decent.
     - See the next section for how to prevent rejections.
 
